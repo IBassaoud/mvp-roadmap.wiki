@@ -1,0 +1,1 @@
+The MVP-Roadmap project follows a typical Angular project structure, with a few custom directories and files added for specific features. This page provides an overview of the main directories and files in the MVP-Roadmap project and their purpose.
