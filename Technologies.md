@@ -1,5 +1,5 @@
 ## Main Technologies
-**Angular (v14.2.4)**: Angular is a platform for building web applications. It includes a component-based framework for building scalable web applications, a collection of well-integrated libraries, and a suite of developer tools.
+**Angular (v14.2.11)**: Angular is a platform for building web applications. It includes a component-based framework for building scalable web applications, a collection of well-integrated libraries, and a suite of developer tools.
 
 **Angular Material (v13.0.0)**: Angular Material is a UI component library for Angular developers. It provides a set of reusable UI components based on Material Design.
 
